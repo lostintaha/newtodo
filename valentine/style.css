@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #ffd6ea, #ff83c0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* MAIN PAGE */
+
+.stage {
+  background: white;
+  padding: 50px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+}
+
+.big {
+  color: #ff1f7a;
+}
+
+.hint {
+  opacity: 0.8;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 14px 34px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.yes {
+  background: #ff0078;
+  color: white;
+}
+
+.no {
+  background: #ffe9b3;
+  position: absolute;
+}
+
+/* YES PAGE */
+
+.yes-page {
+  background: linear-gradient(180deg, #ffb6d5, #ff7bbd);
+}
+
+.yes-card {
+  background: #ffeef6;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 420px;
+}
+
+.yes-img {
+  width: 100%;
+  border-radius: 16px;
+  margin: 20px 0;
+}
+
+.message {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.hearts {
+  margin-top: 15px;
+  font-size: 22px;
+}
+.emoji-box {
+  font-size: 48px;
+  margin: 25px 0;
+}
